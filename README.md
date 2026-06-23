@@ -1,1 +1,63 @@
-# Projeto-agrinho
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto agrinho</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<header class="cabecalho">
+<img src="logo.png" alt="Imagem do logotipo do site">
+
+<img class="icone_compra" src="carrinho de compra.png" alt="Ícone de carrinho de comra">
+
+<div class="logo">
+Meu Site
+</div>
+
+<form class="barra-pesquisa">
+<input type="text" placeholder="Pesquisar..." />
+<button type="submit">🔍</button>
+</form>
+
+<a href="colocar o link do site">Dicas de Cultivo</a>
+<a href="colocar o link do site">Produtos</a>
+<a href="colocar o link do site">Sobre nós</a>
+<a href="colocar o link do site">Login</a>
+
+
+</header>
+
+
+
+<section class="primeira_secao">
+
+<img src="vaca.jpeg" alt="Imagem de uma vaca">
+
+
+<div class="retangulo">
+<h1>
+Ocitopec
+INJTÁVEL 100 ML
+</h1>
+<img src="trator.jpeg" alt="">
+
+</div>
+
+
+
+</section>
+
+
+<footer class="rodape">
+
+
+</footer>
+
+</body>
+
+</html>
